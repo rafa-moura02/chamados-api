@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela de Chamados</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <header class="header">
+    <h1 class="titulo-principal">Sistema de Chamados</h1>
+
+    <form action="">
+        <input type="search" placeholder="Pesquisar chamado...">
+        <input type="submit" value="Buscar">
+    </form> 
+
+  </header>
+
+  <main class="conteudo">
+    <section class="form-section">
+      <h2 class="form-titulo">Criar Novo Chamado</h2>
+
+      <form id="form-chamado" class="form-chamado">
+        <div class="form-grupo">
+          <label for="titulo" class="form-label">Título do Chamado:</label>
+          <input type="text" id="titulo" class="form-input" placeholder="Ex: Computador travando" required>
+        </div>
+
+        <div class="form-grupo">
+          <label for="tipo" class="form-label">Tipo do Chamado:</label>
+          <select id="tipo" class="form-select" required>
+            <option value="">Selecione...</option>
+            <option value="Bug">Bug</option>
+            <option value="Duvida">Duvida</option>  
+            <option value="Solicitação de melhoria">Solicitação de melhoria</option>
+          </select>
+        </div>
+
+        <div class="form-grupo">
+          <label for="descricao" class="form-label">Descrição:</label>
+          <textarea id="descricao" class="form-textarea" rows="4" placeholder="Descreva o problema..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-enviar">Registrar Chamado</button>
+      </form>
+    </section>
+
+    <section class="lista-section">
+      <h2 class="lista-titulo">Chamados Criados</h2>
+      <div class="lista-chamados" id="lista-chamados">
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2025 - Sistema de Chamados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

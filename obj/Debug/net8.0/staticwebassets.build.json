@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "pgsZ08f5GMnbCBkLPCpTD9vh6JUj5adnQpvolsPC+A0=",
+  "Source": "ChamadosApi",
+  "BasePath": "_content/ChamadosApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ChamadosApi\\wwwroot",
+      "Source": "ChamadosApi",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\index.html",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\script.js",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\style.css",
+      "SourceId": "ChamadosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Administrador\\Downloads\\Sistema De Chamados\\wwwroot\\",
+      "BasePath": "_content/ChamadosApi",
+      "RelativePath": "style.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\style.css"
+    }
+  ]
+}
